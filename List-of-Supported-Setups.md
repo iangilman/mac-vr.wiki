@@ -1,4 +1,6 @@
-# MacBookPro 14,3 (15-inch, 2017)
+Examples of hardware/software combinations known to work. No another? Add it here!
+
+## MacBookPro 14,3 (15-inch, 2017)
 
 | Hardware/Software   | Version                                                  |
 |:------------------- |:-------------------------------------------------------- |
