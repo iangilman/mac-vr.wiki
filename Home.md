@@ -5,4 +5,5 @@ If you have info we should add here, go ahead and edit the appropriate page, or 
 * [[SteamVR]]
 * [[Unity]]
 * [[WebVR]]
+* [[360 Photos & Video]]
 * [[List of Supported Setups]]
