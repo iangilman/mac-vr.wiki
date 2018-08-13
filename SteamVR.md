@@ -7,6 +7,10 @@ You may optionally want to switch over to the beta to get the latest updates:
 1. Go to the VR section of your library, right-click on SteamVR, and select Properties.
 2. In the resulting window, click into the Betas tab and select "beta - SteamVR Beta Update" from the menu.
 
+If you encounter problems and want to file bug reports, the SteamVR GitHub project is: 
+
+https://github.com/ValveSoftware/openvr
+
 Very few SteamVR experiences work on the Mac at the moment. Here's the list:
 
 * [Blobby Tennis](http://store.steampowered.com/app/628530/Blobby_Tennis/) (a simple free game; good for making sure your system works)
