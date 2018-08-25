@@ -15,3 +15,4 @@ Very few SteamVR experiences work on the Mac at the moment. Here's the list:
 
 * [Blobby Tennis](http://store.steampowered.com/app/628530/Blobby_Tennis/) (a simple free game; good for making sure your system works)
 * [Gravity Sketch](http://store.steampowered.com/app/551370/Gravity_Sketch_VR/) (a $30 painting program in early access)
+* [Electronauts](https://store.steampowered.com/app/691160/Electronauts/) (a $20 music remix experience)
